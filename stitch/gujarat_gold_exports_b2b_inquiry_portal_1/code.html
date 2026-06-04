@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gujarat Gold Exports - B2B Inquiry Portal</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Setup -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#C05A3B",
+              "background-light": "#F5F2E9",
+              "background-dark": "#2D241E",
+              "surface": "#EAE4D3",
+              "text-main": "#2D241E",
+              "muted": "#6F635B",
+              "accent": "#8A9A86"
+            },
+            fontFamily: {
+              "heading": ["Playfair Display", "serif"],
+              "body": ["Lora", "serif"],
+              "mono": ["Space Mono", "monospace"]
+            },
+            borderRadius: {
+              "DEFAULT": "0px",
+              "none": "0px",
+              "sm": "0px",
+              "md": "0px",
+              "lg": "0px",
+              "xl": "0px",
+              "2xl": "0px",
+              "3xl": "0px",
+              "full": "0px"
+            },
+            spacing: {
+              'sm': '16px',
+              'md': '32px',
+              'lg': '64px',
+              'xl': '120px'
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #F5F2E9;
+            color: #2D241E;
+        }
+        
+        .border-editorial {
+            border: 1px solid #6F635B;
+        }
+        
+        .border-editorial-focus:focus-within {
+            border: 2px solid #2D241E;
+            margin: -1px; /* Offset the 2px border */
+        }
+        
+        /* Floating label styles */
+        .floating-input:focus ~ .floating-label,
+        .floating-input:not(:placeholder-shown) ~ .floating-label {
+            transform: translateY(-130%) scale(0.85);
+            color: #6F635B;
+        }
+        
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%232D241E' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 1rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+        }
+    </style>
+</head>
+<body class="font-body min-h-screen flex flex-col items-center justify-center p-sm md:p-lg relative">
+<!-- Back to Main Exception for Focused View -->
+<a class="absolute top-sm left-sm md:top-md md:left-md flex items-center gap-3 text-text-main hover:bg-text-main hover:text-background-light px-4 py-2 border border-editorial transition-all duration-300" href="#"><span class="material-symbols-outlined text-lg">arrow_back</span><span class="font-mono text-[11px] tracking-[2px] uppercase font-bold">Return to Site</span></a>
+<!-- Main Content Container -->
+<main class="w-full max-w-[600px] mt-xl md:mt-0"><div class="flex justify-center mb-md"><img alt="Gujarat Gold Exports Logo" class="h-40 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJPi6i3Z-6VzZiEGRXOlrPL3i2Dyj33DrVWt6T2gv9PcbmAzUL_D3_DUENjvrHu7q90PYG701-qINIhxR9hF_7fCDabkHWaz_viM_atert7Y5S53ZLPelEQ7L0sixYE_8Kq-WHiMQoizh-yyUlx9XAb-2xM3e17ZdP281mxH0xupe0QXJshQ03_p2xUgQq5TGWeHBAPpyF3fQdrA3oDvvbtnsQCD72BEJ4lUjCRduRJ_z3epwFppCFms9FUthDuQ-lQiPBP2SzG0c"/></div>
+<!-- Header Section -->
+<div class="text-center mb-md">
+<h1 class="font-heading text-4xl md:text-5xl font-bold mb-4 tracking-tight" style="opacity: 1;">Direct From Gujarat Gold Exports</h1>
+<p class="font-body text-muted text-lg">The Gold of Gujarat, Traced to the Soil. Partner with us for premium wholesale dehydrated onion, strictly traced from the soils of Mahuva to your port.</p>
+</div>
+<!-- Surface Card / Form Container -->
+<div class="bg-surface p-md md:p-lg border-editorial relative overflow-hidden transition-all duration-300" id="form-container">
+<form class="space-y-sm" id="inquiry-form">
+<!-- Company Name Field -->
+<div class="relative bg-background-light border-editorial border-editorial-focus transition-all duration-200">
+<input class="floating-input block w-full px-4 pt-6 pb-2 text-text-main bg-transparent border-none appearance-none focus:outline-none focus:ring-0 peer font-body text-lg" id="company" name="company" placeholder=" " required="" type="text"/>
+<label class="floating-label absolute text-muted duration-300 transform -translate-y-1/2 top-1/2 left-4 z-10 origin-[0] cursor-text peer-focus:text-muted font-mono uppercase text-[10px] tracking-[2px] font-bold" for="company">
+                        Company Name
+                    </label>
+</div>
+<!-- Volume Dropdown -->
+<div class="relative bg-background-light border-editorial border-editorial-focus transition-all duration-200">
+<select class="block w-full px-4 py-4 text-text-main bg-transparent border-none focus:outline-none focus:ring-0 font-body text-lg cursor-pointer font-mono uppercase text-[10px] tracking-[2px] font-bold" id="volume" name="volume" required="">
+<option class="text-muted" disabled="" selected="" value="">VOLUME REQUIRED (MT)</option>
+<option value="1-5">1 - 5 Metric Tons</option>
+<option value="5-20">5 - 20 Metric Tons</option>
+<option value="20-50">20 - 50 Metric Tons</option>
+<option value="50+">50+ Metric Tons</option>
+</select>
+</div>
+<!-- Destination Port Field -->
+<div class="relative bg-background-light border-editorial border-editorial-focus transition-all duration-200">
+<input class="floating-input block w-full px-4 pt-6 pb-2 text-text-main bg-transparent border-none appearance-none focus:outline-none focus:ring-0 peer font-body text-lg" id="port" name="port" placeholder=" " required="" type="text"/>
+<label class="floating-label absolute text-muted duration-300 transform -translate-y-1/2 top-1/2 left-4 z-10 origin-[0] cursor-text peer-focus:text-muted font-mono uppercase text-[10px] tracking-[2px] font-bold" for="port">
+                        Destination Port
+                    </label>
+</div>
+<!-- Message Field -->
+<div class="relative bg-background-light border-editorial border-editorial-focus transition-all duration-200 h-32">
+<textarea class="floating-input block w-full h-full px-4 pt-6 pb-2 text-text-main bg-transparent border-none appearance-none focus:outline-none focus:ring-0 peer font-body text-lg resize-none" id="message" name="message" placeholder=" "></textarea>
+<label class="floating-label absolute text-muted duration-300 transform -translate-y-[2.5rem] top-8 left-4 z-10 origin-[0] cursor-text peer-focus:text-muted font-mono uppercase text-[10px] tracking-[2px] font-bold" for="message">
+                        Additional Details (Optional)
+                    </label>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-text-main text-background-light font-mono uppercase tracking-[1px] text-[13px] font-bold py-4 mt-6 border border-text-main hover:bg-background-light hover:text-text-main transition-colors duration-0 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-text-main focus:ring-offset-surface" id="submit-btn" type="submit">
+                    Submit Inquiry
+                </button>
+</form>
+<!-- Success State (Hidden initially) -->
+<div class="hidden absolute inset-0 bg-surface flex flex-col items-center justify-center p-lg text-center" id="success-state">
+<span class="material-symbols-outlined text-4xl text-accent mb-6">eco</span>
+<h2 class="font-heading text-3xl font-bold mb-4 text-text-main leading-tight">Inquiry Received</h2>
+<p class="font-body text-muted text-lg">Your request has been securely logged with Gujarat Gold Exports. Our export team will review your specifications and contact you within 24 hours.</p>
+<button class="mt-8 font-mono text-xs uppercase tracking-widest text-text-main border-b border-text-main pb-1 hover:text-primary hover:border-primary transition-colors" onclick="resetForm()">
+                    Submit Another Request
+                </button>
+</div>
+</div>
+<!-- Decorative Botanical Touch -->
+<div class="mt-xl flex justify-center pointer-events-none mb-lg"><img alt="Gujarat Gold Exports Logo" class="w-24 h-24 object-contain opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJPi6i3Z-6VzZiEGRXOlrPL3i2Dyj33DrVWt6T2gv9PcbmAzUL_D3_DUENjvrHu7q90PYG701-qINIhxR9hF_7fCDabkHWaz_viM_atert7Y5S53ZLPelEQ7L0sixYE_8Kq-WHiMQoizh-yyUlx9XAb-2xM3e17ZdP281mxH0xupe0QXJshQ03_p2xUgQq5TGWeHBAPpyF3fQdrA3oDvvbtnsQCD72BEJ4lUjCRduRJ_z3epwFppCFms9FUthDuQ-lQiPBP2SzG0c"/></div>
+</main>
+<script>
+        document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submit-btn');
+            const form = document.getElementById('inquiry-form');
+            const successState = document.getElementById('success-state');
+            
+            // Visual feedback
+            btn.textContent = 'SENDING...';
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+            
+            // Simulate network request
+            setTimeout(() => {
+                form.classList.add('opacity-0');
+                
+                setTimeout(() => {
+                    form.style.display = 'none';
+                    successState.classList.remove('hidden');
+                    // Trigger reflow
+                    void successState.offsetWidth;
+                    successState.classList.add('animate-fade-in');
+                    
+                    // Reset button for next time
+                    btn.textContent = 'SUBMIT INQUIRY';
+                    btn.classList.remove('opacity-75', 'cursor-not-allowed');
+                }, 300);
+                
+            }, 1500);
+        });
+
+        function resetForm() {
+            const form = document.getElementById('inquiry-form');
+            const successState = document.getElementById('success-state');
+            
+            form.reset();
+            successState.classList.add('hidden');
+            form.style.display = 'block';
+            
+            // Short delay before fading form back in
+            setTimeout(() => {
+                form.classList.remove('opacity-0');
+            }, 50);
+        }
+    </script>
+</body></html>

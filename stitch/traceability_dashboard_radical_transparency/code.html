@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Traceability Dashboard - Gujarat Gold Exports</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "taupe-muted": "#6F635B",
+                        "secondary-fixed": "#e8e2d1",
+                        "espresso": "#2D241E",
+                        "surface": "#fff8f5",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#ccc6b6",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#bbcbb6",
+                        "primary": "#9b3f22",
+                        "sand": "#EAE4D3",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#1e1c11",
+                        "tertiary": "#51604e",
+                        "outline-variant": "#ddc0b9",
+                        "sage": "#8A9A86",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3c4b3a",
+                        "on-tertiary-fixed": "#111f11",
+                        "on-primary-container": "#fffbff",
+                        "primary-fixed": "#ffdbd1",
+                        "secondary": "#625e51",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#e7d7cd",
+                        "terracotta": "#C05A3B",
+                        "surface-variant": "#f0dfd6",
+                        "surface-container-high": "#f6e5db",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#ffede4",
+                        "inverse-primary": "#ffb59f",
+                        "on-background": "#221a14",
+                        "secondary-container": "#e8e2d1",
+                        "outline": "#89726b",
+                        "primary-fixed-dim": "#ffb59f",
+                        "inverse-surface": "#382e28",
+                        "on-surface-variant": "#56423d",
+                        "tertiary-container": "#697966",
+                        "primary-container": "#bb5638",
+                        "surface-tint": "#9f4124",
+                        "background": "#fff8f5",
+                        "surface-container": "#fcebe1",
+                        "on-surface": "#221a14",
+                        "on-primary-fixed": "#3a0a00",
+                        "on-secondary-container": "#686457",
+                        "tertiary-fixed": "#d7e7d1",
+                        "surface-container-low": "#fff1e9",
+                        "surface-bright": "#fff8f5",
+                        "on-primary-fixed-variant": "#7f2a0f",
+                        "on-tertiary-container": "#f7fff1",
+                        "on-secondary-fixed-variant": "#4a473a",
+                        "warm-cream": "#F5F2E9",
+                        "surface-container-highest": "#f0dfd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "24px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "gutter": "32px",
+                        "story-max-width": "800px"
+                    },
+                    "fontFamily": {
+                        "headline-md": [
+                            "Playfair Display"
+                        ],
+                        "headline-lg": [
+                            "Playfair Display"
+                        ],
+                        "body-lg": [
+                            "Literata"
+                        ],
+                        "label-ui": [
+                            "Space Mono"
+                        ],
+                        "body-md": [
+                            "Literata"
+                        ],
+                        "display-lg": [
+                            "Playfair Display"
+                        ],
+                        "label-technical": [
+                            "Space Mono"
+                        ],
+                        "headline-lg-mobile": [
+                            "Playfair Display"
+                        ]
+                    },
+                    "fontSize": {
+                        "headline-md": [
+                            "32px",
+                            {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "headline-lg": [
+                            "48px",
+                            {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "body-lg": [
+                            "18px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "label-ui": [
+                            "13px",
+                            {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "body-md": [
+                            "16px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "display-lg": [
+                            "72px",
+                            {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "label-technical": [
+                            "14px",
+                            {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "headline-lg-mobile": [
+                            "32px",
+                            {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                            }
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-warm-cream text-espresso font-body-md antialiased selection:bg-terracotta selection:text-white min-h-screen flex flex-col">
+<!-- TopNavBar Component -->
+<nav class="bg-surface dark:bg-inverse-surface border-b-2 border-espresso dark:border-outline-variant w-full sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-unit max-w-full mx-auto">
+<div class="flex items-center gap-4">
+<img alt="HERITAGE ORIGINS Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugnXzH580uKYrHWqROoK0yk5yKDHHZHv0O2vcgfiVQr60AcHwbNEWCnIQOAZUB_U7BfB5IUyQmDohVsFWmfVP-TDnJfVl3ntCT1HgAmg-lGFICWDBj5veX_Lle3XPfO8ZbUT3lcTFgBDY2qb3soK2a3VASC30c6gpl3LKgCuCaXMbQvulLoz2UlQuRXcOXEjkq8kz8cpqCdZ_3WDazvB5l2tUG9IXOHE5IP6eY-WxeioEZ2dEBpxyEo8A"/>
+<span class="font-headline-md text-headline-md font-bold text-terracotta dark:text-primary-fixed-dim">HERITAGE ORIGINS</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-label-technical text-label-technical">
+<a class="text-taupe-muted dark:text-on-surface-variant hover:text-terracotta dark:hover:text-primary-fixed duration-0" href="#">Product Catalog</a>
+<a class="text-espresso dark:text-on-surface border-b-2 border-terracotta pb-1 hover:text-terracotta dark:hover:text-primary-fixed duration-0" href="#">Traceability Lab</a>
+<a class="text-taupe-muted dark:text-on-surface-variant hover:text-terracotta dark:hover:text-primary-fixed duration-0" href="#">Our Heritage</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center border-b border-espresso pb-1">
+<span class="material-symbols-outlined text-espresso mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none outline-none focus:ring-0 p-0 font-label-technical text-label-technical text-espresso placeholder-taupe-muted w-32 focus:w-48 transition-all duration-300" placeholder="SEARCH BATCH..." type="text"/>
+</div>
+<button class="bg-terracotta hover:bg-espresso text-white font-label-ui text-label-ui px-6 py-3 uppercase tracking-widest duration-0">Client Portal</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Search Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col items-center justify-center border-b border-taupe-muted/30">
+<div class="max-w-3xl w-full text-center space-y-8">
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-espresso mb-4">Traceability Dashboard</h1>
+<p class="font-body-lg text-body-lg text-taupe-muted mb-12">Enter your batch identifier to review origin metadata, soil profiles, and laboratory certifications.</p>
+<div class="relative w-full max-w-xl mx-auto flex items-end">
+<div class="flex-grow border-b-2 border-espresso pb-2 flex items-center">
+<span class="font-label-technical text-label-technical text-taupe-muted mr-4">BATCH ID:</span>
+<input class="w-full bg-transparent border-none outline-none focus:ring-0 p-0 font-label-technical text-label-technical text-espresso uppercase tracking-widest" placeholder="e.g., GG-2023-B49" type="text" value="GG-2023-B49"/>
+<span class="animate-pulse font-label-technical text-terracotta">_</span>
+</div>
+<button class="ml-4 bg-espresso hover:bg-terracotta text-white font-label-ui text-label-ui px-8 py-3 duration-0">QUERY</button>
+</div>
+</div>
+</section>
+<!-- Dashboard Results -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="max-w-7xl mx-auto">
+<!-- Status Header -->
+<div class="flex items-center gap-4 mb-12 border-b border-espresso pb-6">
+<div class="bg-sage text-espresso font-label-ui text-label-ui px-3 py-1 border border-espresso uppercase flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" data-icon="check_circle">check_circle</span>
+                        Batch Validated
+                    </div>
+<span class="font-headline-md text-headline-md text-espresso">GG-2023-B49</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left Column: Image & Profile -->
+<div class="md:col-span-5 space-y-gutter">
+<div class="border border-taupe-muted p-2 bg-sand">
+<img alt="Mahuva Onion Farm fields at sunrise" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500 border border-espresso" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBodeaXuoaAOeI4TViQntQeKIzab7zweqKRM0nHEQ7tylN0JfDzQdVBCBxse8ZhexHVLHpU90pv_cBJHlCXnEV074jigj0OwvgDelRH-yfFHB7x69TWr5m5NwE2jSHrPghxCnzEmR3hRy2rrUiyFVM9cokqQp3eBv6DfoyQuMDjtVvsUFx5QwHXQpE5x2w9Mbo1CZLNntVHO3VzYrKur0ymiGhThiF9b3BnvHLfFcIzbjo3m44FveNmN8A8qUk6jB-Vf_IWPFySUwQ"/>
+<div class="mt-4 flex justify-between items-end border-t border-taupe-muted/50 pt-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-espresso mb-1">Mahuva Farms</h3>
+<p class="font-body-md text-body-md text-taupe-muted italic">Gujarat, India</p>
+</div>
+<div class="text-right font-label-technical text-label-technical text-espresso">
+<p>21.09° N</p>
+<p>71.76° E</p>
+</div>
+</div>
+</div>
+<div class="border border-taupe-muted p-6 bg-surface">
+<h4 class="font-label-ui text-label-ui text-terracotta mb-4 border-b border-taupe-muted/30 pb-2">PRODUCER METADATA</h4>
+<dl class="space-y-4 font-label-technical text-label-technical">
+<div class="flex justify-between border-b border-taupe-muted/10 pb-2">
+<dt class="text-taupe-muted">Farmer</dt>
+<dd class="text-espresso">Ramesh Patel</dd>
+</div>
+<div class="flex justify-between border-b border-taupe-muted/10 pb-2">
+<dt class="text-taupe-muted">Crop Variety</dt>
+<dd class="text-espresso">White Onion (Dehydrated)</dd>
+</div>
+<div class="flex justify-between border-b border-taupe-muted/10 pb-2">
+<dt class="text-taupe-muted">Soil Type</dt>
+<dd class="text-espresso">Alluvial Sandy Loam</dd>
+</div>
+</dl>
+</div>
+</div>
+<!-- Right Column: Timeline & Certs -->
+<div class="md:col-span-7 space-y-gutter">
+<!-- Timeline -->
+<div class="border border-espresso p-8 bg-surface">
+<h4 class="font-label-ui text-label-ui text-espresso mb-8 border-b border-espresso pb-2">HARVEST TIMELINE</h4>
+<div class="relative pl-6 border-l border-espresso space-y-12 py-4">
+<!-- Node 1 -->
+<div class="relative">
+<div class="absolute -left-[31px] top-1 w-3 h-3 bg-terracotta border border-espresso"></div>
+<div class="font-label-technical text-label-technical text-terracotta mb-1">Nov 2022</div>
+<h5 class="font-headline-md text-[20px] text-espresso mb-2">Sown</h5>
+<p class="font-body-md text-body-md text-taupe-muted">Seeds planted in nutrient-rich alluvial soil following the monsoon season.</p>
+</div>
+<!-- Node 2 -->
+<div class="relative">
+<div class="absolute -left-[31px] top-1 w-3 h-3 bg-surface border border-espresso"></div>
+<div class="font-label-technical text-label-technical text-taupe-muted mb-1">Mar 2023</div>
+<h5 class="font-headline-md text-[20px] text-espresso mb-2">Harvested</h5>
+<p class="font-body-md text-body-md text-taupe-muted">Hand-harvested at peak maturity to ensure optimal pungency and solid content.</p>
+</div>
+<!-- Node 3 -->
+<div class="relative">
+<div class="absolute -left-[31px] top-1 w-3 h-3 bg-surface border border-espresso"></div>
+<div class="font-label-technical text-label-technical text-taupe-muted mb-1">Mar 2023</div>
+<h5 class="font-headline-md text-[20px] text-espresso mb-2">Dehydrated</h5>
+<p class="font-body-md text-body-md text-taupe-muted">Processed through continuous hot air drying tunnels within 24 hours of harvest.</p>
+</div>
+<!-- Node 4 -->
+<div class="relative">
+<div class="absolute -left-[31px] top-1 w-3 h-3 bg-espresso border border-espresso"></div>
+<div class="font-label-technical text-label-technical text-espresso mb-1">Apr 2023</div>
+<h5 class="font-headline-md text-[20px] text-espresso mb-2">Lab Tested</h5>
+<p class="font-body-md text-body-md text-taupe-muted">Cleared rigorous microbiological and physio-chemical analysis.</p>
+</div>
+</div>
+</div>
+<!-- Certificates -->
+<div class="border border-taupe-muted p-8 bg-sand">
+<h4 class="font-label-ui text-label-ui text-espresso mb-6 border-b border-taupe-muted/50 pb-2">LAB QUALITY CERTIFICATES</h4>
+<div class="space-y-4">
+<a class="flex items-center justify-between p-4 border border-espresso bg-surface hover:bg-espresso hover:text-white group transition-colors duration-0" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-terracotta group-hover:text-white" data-icon="attachment">attachment</span>
+<span class="font-label-technical text-label-technical">Phytosanitary Certificate.pdf</span>
+</div>
+<span class="font-label-technical text-label-technical text-taupe-muted group-hover:text-taupe-muted">2.4 MB</span>
+</a>
+<a class="flex items-center justify-between p-4 border border-espresso bg-surface hover:bg-espresso hover:text-white group transition-colors duration-0" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-terracotta group-hover:text-white" data-icon="attachment">attachment</span>
+<span class="font-label-technical text-label-technical">FSSAI Grade AAA Report.pdf</span>
+</div>
+<span class="font-label-technical text-label-technical text-taupe-muted group-hover:text-taupe-muted">1.8 MB</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-espresso dark:bg-surface-container-highest border-t-2 border-espresso dark:border-outline w-full px-margin-desktop py-section-gap flex flex-col md:flex-row justify-between items-center">
+<div class="font-headline-md text-headline-md text-terracotta mb-8 md:mb-0">
+            HERITAGE ORIGINS
+        </div>
+<div class="flex flex-wrap justify-center gap-6 font-label-technical text-label-technical mb-8 md:mb-0">
+<a class="text-warm-cream dark:text-espresso opacity-80 hover:opacity-100 transition-opacity" href="#">Trade Compliance</a>
+<a class="text-warm-cream dark:text-espresso opacity-80 hover:opacity-100 transition-opacity" href="#">Sustainability Report</a>
+<a class="text-terracotta underline hover:opacity-100 transition-opacity" href="#">Traceability Protocol</a>
+<a class="text-warm-cream dark:text-espresso opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+</div>
+<div class="font-label-technical text-label-technical text-warm-cream dark:text-espresso opacity-60">
+            © 2024 DEHYDRATED ORIGINS EXPORT CO. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+</body></html>

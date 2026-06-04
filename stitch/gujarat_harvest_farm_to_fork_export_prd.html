@@ -1,0 +1,197 @@
+# Gujarat Gold: Farm-to-Fork Export
+
+## Product Overview
+
+**The Pitch:** A premium B2B digital storefront and traceability platform for Gujarat's finest dehydrated onion powder. It bridges the gap between traditional Indian agriculture and global wholesale markets through radical transparency and editorial-grade design.
+
+**For:** Global B2B food manufacturers, premium spice distributors, and high-end retail buyers who care deeply about origin, ethical sourcing, and uncompromising quality standards.
+
+**Device:** desktop
+
+**Design Direction:** Organic editorial meets agricultural tech. Warm terracotta and sage tones grounded by sophisticated cream expanses, driven by elegant serif typography and botanical field illustrations.
+
+**Inspired by:** Flamingo Estate, Aesop, and premium single-origin coffee roasters.
+
+---
+
+## Screens
+
+- **Landing Page:** Establishes the "Farm-to-Fork" narrative, highlighting the Mahuva region and the dehydration process.
+- **Product Showcase:** Highlights packaging concepts, bulk specifications, and technical grading of the onion powder.
+- **Traceability Dashboard:** Allows buyers to enter a batch number to view exact farm origin, harvest dates, and quality lab reports.
+- **B2B Inquiry Portal:** A streamlined, high-trust contact flow for wholesale orders and sample requests.
+
+---
+
+## Key Flows
+
+**Batch Verification:** Buyer verifying a shipment's origin
+
+1. User is on **Landing Page** -> sees **"Trace Your Batch"** navigation link
+2. User clicks **"Trace Your Batch"** -> navigates to Traceability Dashboard
+3. User enters `GG-2023-B49` in the search input -> presses enter
+4. Reveals a detailed farm profile, farmer story, harvest date, and downloadable lab certificates.
+
+---
+
+<details>
+<summary>Design System</summary>
+
+## Color Palette
+
+- **Primary:** `#C05A3B` - Terracotta (CTAs, key highlights, botanical accents)
+- **Background:** `#F5F2E9` - Warm Cream (Main page background)
+- **Surface:** `#EAE4D3` - Sand (Cards, secondary sections, forms)
+- **Text:** `#2D241E` - Espresso Brown (Headings, primary body text)
+- **Muted:** `#6F635B` - Taupe (Secondary text, borders, metadata)
+- **Accent:** `#8A9A86` - Sage Green (Success states, farm indicators, badges)
+
+## Typography
+
+Distinctive serif pairings to evoke a heritage, premium editorial feel, offset by a technical monospace font for agricultural data.
+
+- **Headings:** Playfair Display, 600/700, 32-72px
+- **Body:** Lora, 400, 18px (line-height: 1.6)
+- **Small text:** Lora, 400, 14px
+- **Data/Technical:** Space Mono, 400/700, 14px (Batch numbers, dates, weights)
+- **Buttons:** Space Mono, 700, 13px, uppercase, tracking: 1px
+
+**Style notes:** Sharp 0px border radius on all containers to mimic print layouts. Subtle 1px solid borders in `#6F635B` instead of drop shadows. Layouts rely on ample whitespace and asymmetric grid alignments typical of editorial magazines. Logo style is a minimalist serif wordmark accompanied by a detailed, vintage-style botanical line-drawing of an allium (onion) bulb.
+
+## Design Tokens
+
+```css
+:root {
+  --color-primary: #C05A3B;
+  --color-background: #F5F2E9;
+  --color-surface: #EAE4D3;
+  --color-text: #2D241E;
+  --color-muted: #6F635B;
+  --color-accent: #8A9A86;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lora', serif;
+  --font-mono: 'Space Mono', monospace;
+  --radius: 0px;
+  --spacing-sm: 16px;
+  --spacing-md: 32px;
+  --spacing-lg: 64px;
+  --spacing-xl: 120px;
+}
+```
+
+</details>
+
+---
+
+<details>
+<summary>Screen Specifications</summary>
+
+### Landing Page
+
+**Purpose:** Hook B2B buyers with the origin story, visual quality, and brand prestige.
+
+**Layout:** Split-screen hero, cascading asymmetric editorial text blocks, full-width footer.
+
+**Key Elements:**
+- **Hero Section:** Left 50% contains large `Playfair Display` headline "The Gold of Gujarat." Right 50% is a high-resolution, earthy photo of harvested white onions on dry soil.
+- **Story Block:** 800px max-width centered. "Cultivated in Mahuva. Dehydrated within 24 hours of harvest." Features a vintage botanical illustration.
+- **CTA Button:** Solid `#C05A3B` rectangle, sharp corners, white `Space Mono` text "REQUEST A SAMPLE".
+
+**States:**
+- **Loading:** Simple cream screen with a fading terracotta allium icon.
+
+**Components:**
+- **Navigation Bar:** 80px height, `#F5F2E9` background, 1px bottom border `#6F635B`. Left: Logo. Right: Text links ("Product", "Traceability", "Wholesale").
+- **Stat Grid:** 3 columns. `Space Mono` numbers ("10,000+ MT", "Grade A", "100% Traceable").
+
+**Interactions:**
+- **Hover CTA:** Background shifts to `#2D241E`, text remains white, crisp instant transition (no easing).
+- **Scroll:** Slow parallax on the right-side hero image.
+
+---
+
+### Product Showcase
+
+**Purpose:** Detail the technical specifications, packaging formats, and quality grading.
+
+**Layout:** Sticky left sidebar for product specs, scrolling right column for images and descriptions.
+
+**Key Elements:**
+- **Packaging Concept Render:** Large images of bulk kraft-paper sacks with bold typography and stamped batch numbers, alongside premium retail glass jars with textured cream labels.
+- **Spec Table:** 1px `#6F635B` borders. Rows for "Moisture Content: < 6%", "Color: Creamy White", "Mesh Size: 100-120".
+- **Download Brochure Action:** Ghost button with `#2D241E` border and text.
+
+**States:**
+- **Hover on Image:** Slight 1.05x scale zoom inside a fixed overflow-hidden container.
+
+**Components:**
+- **Tabbed Spec Viewer:** Top borders acting as active indicators (`#C05A3B` for active, transparent for inactive) switching between "Chemical", "Physical", "Microbiological".
+
+**Interactions:**
+- **Click Tab:** Instantly swaps content below, no cross-fade.
+
+---
+
+### Traceability Dashboard
+
+**Purpose:** Allow buyers to trace their specific shipment back to the farmer.
+
+**Layout:** Centered focused search transitioning to a split-panel dashboard upon entry.
+
+**Key Elements:**
+- **Search Bar:** Massive 72px tall input field, 0px radius, 2px bottom border `#2D241E`. Placeholder: `ENTER BATCH NO.`
+- **Result Header:** Displays "Batch GG-2023-B49 Validated" in `#8A9A86` text.
+- **Farm Profile:** Photo of the specific farm, coordinates in `Space Mono`, date of harvest, date of dehydration.
+- **Lab Certificates:** PDF download links with small paperclip icons.
+
+**States:**
+- **Empty:** Only the massive search bar in the center of the screen.
+- **Loading:** Blinking cursor block (like a terminal) while "querying database".
+- **Error:** Red text (`#C05A3B`) below input: "Batch not found. Please verify the code on your manifest."
+
+**Components:**
+- **Timeline:** Vertical line in `#6F635B` with nodes indicating "Harvested", "Dehydrated", "Tested", "Shipped".
+
+**Interactions:**
+- **Hover PDF link:** Underline appears, color shifts to `#C05A3B`.
+
+---
+
+### B2B Inquiry Portal
+
+**Purpose:** High-conversion lead capture for wholesale orders.
+
+**Layout:** Clean, single-column form centered on an `#EAE4D3` surface card.
+
+**Key Elements:**
+- **Headline:** "Direct From The Source"
+- **Form Fields:** Floating label inputs. Sharp rectangular borders. Fields: "Company Name", "Volume Required (MT)", "Destination Port", "Message".
+- **Submit Button:** Full width, `#2D241E` background, white text "SUBMIT INQUIRY".
+
+**States:**
+- **Active Field:** Border thickens to 2px `#2D241E`.
+- **Success:** Form replaced by large serif text: "Your inquiry has been received. Our export team will contact you within 24 hours."
+
+**Components:**
+- **Dropdown:** "Volume Required" select box with native styling overridden to match the sharp, print-inspired aesthetic.
+
+**Interactions:**
+- **Click Submit:** Button text changes to "SENDING..." before showing success state.
+
+</details>
+
+---
+
+<details>
+<summary>Build Guide</summary>
+
+**Stack:** HTML + Tailwind CSS v3
+
+**Build Order:**
+1. **Design Tokens & Typography Setup:** Configure Tailwind config with Playfair Display, Lora, Space Mono, and custom color palette to establish the rigid, editorial baseline.
+2. **Landing Page:** Establishes the core UI patterns (nav, buttons, asymmetrical grids, 1px borders).
+3. **Traceability Dashboard:** Introduces form elements, search interactions, and the monospace data-display components.
+4. **Product Showcase:** Builds on the typography hierarchy with complex tables and tabbed layouts.
+5. **B2B Inquiry Portal:** Reuses input components from Traceability to create the final contact flow.
+
+</details>

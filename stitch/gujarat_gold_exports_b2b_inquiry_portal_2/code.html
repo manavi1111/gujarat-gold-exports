@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inquiry Portal - Gujarat Gold Exports</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fff8f5",
+                      "on-secondary-fixed-variant": "#4a473a",
+                      "surface-dim": "#e7d7cd",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#221a14",
+                      "primary-fixed-dim": "#ffb59f",
+                      "surface-container-high": "#f6e5db",
+                      "on-surface-variant": "#56423d",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#ffede4",
+                      "tertiary-fixed-dim": "#bbcbb6",
+                      "inverse-primary": "#ffb59f",
+                      "surface": "#fff8f5",
+                      "on-tertiary-container": "#f7fff1",
+                      "on-secondary-container": "#686457",
+                      "secondary-container": "#e8e2d1",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#221a14",
+                      "on-tertiary-fixed": "#111f11",
+                      "surface-tint": "#9f4124",
+                      "primary-container": "#bb5638",
+                      "on-primary-fixed": "#3a0a00",
+                      "error": "#ba1a1a",
+                      "surface-container": "#fcebe1",
+                      "background": "#fff8f5",
+                      "warm-cream": "#F5F2E9",
+                      "on-secondary-fixed": "#1e1c11",
+                      "sand": "#EAE4D3",
+                      "outline": "#89726b",
+                      "tertiary-container": "#697966",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#d7e7d1",
+                      "secondary": "#625e51",
+                      "surface-container-low": "#fff1e9",
+                      "espresso": "#2D241E",
+                      "error-container": "#ffdad6",
+                      "primary-fixed": "#ffdbd1",
+                      "taupe-muted": "#6F635B",
+                      "sage": "#8A9A86",
+                      "on-primary-fixed-variant": "#7f2a0f",
+                      "on-primary-container": "#fffbff",
+                      "secondary-fixed-dim": "#ccc6b6",
+                      "surface-variant": "#f0dfd6",
+                      "secondary-fixed": "#e8e2d1",
+                      "outline-variant": "#ddc0b9",
+                      "terracotta": "#C05A3B",
+                      "on-tertiary-fixed-variant": "#3c4b3a",
+                      "surface-container-highest": "#f0dfd6",
+                      "primary": "#9b3f22",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#382e28",
+                      "tertiary": "#51604e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "story-max-width": "800px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "24px",
+                      "gutter": "32px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-ui": [
+                              "Space Mono"
+                      ],
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Literata"
+                      ],
+                      "label-technical": [
+                              "Space Mono"
+                      ],
+                      "body-md": [
+                              "Literata"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-ui": [
+                              "13px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-technical": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body class="bg-warm-cream text-espresso antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-container w-full top-0 sticky border-b-2 border-espresso dark:border-outline flex justify-between items-center px-margin-desktop py-unit max-w-full mx-auto z-50">
+<div class="flex items-center gap-4">
+<img alt="Gujarat Gold Exports Logo" class="h-12 w-12 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugnXzH580uKYrHWqROoK0yk5yKDHHZHv0O2vcgfiVQr60AcHwbNEWCnIQOAZUB_U7BfB5IUyQmDohVsFWmfVP-TDnJfVl3ntCT1HgAmg-lGFICWDBj5veX_Lle3XPfO8ZbUT3lcTFgBDY2qb3soK2a3VASC30c6gpl3LKgCuCaXMbQvulLoz2UlQuRXcOXEjkq8kz8cpqCdZ_3WDazvB5l2tUG9IXOHE5IP6eY-WxeioEZ2dEBpxyEo8A"/>
+<span class="font-headline-md text-headline-md font-bold text-espresso dark:text-surface-bright hidden md:inline">Gujarat Gold</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-espresso dark:text-on-surface-variant font-medium hover:text-terracotta transition-colors duration-100 cursor-pointer active:opacity-80 font-label-technical text-label-technical" href="#">Catalog</a>
+<a class="text-espresso dark:text-on-surface-variant font-medium hover:text-terracotta transition-colors duration-100 cursor-pointer active:opacity-80 font-label-technical text-label-technical" href="#">Traceability</a>
+<a class="text-espresso dark:text-on-surface-variant font-medium hover:text-terracotta transition-colors duration-100 cursor-pointer active:opacity-80 font-label-technical text-label-technical" href="#">Heritage</a>
+</div>
+<button class="bg-terracotta text-white font-label-ui text-label-ui px-6 py-3 rounded-none hover:bg-espresso transition-colors duration-0 cursor-pointer active:opacity-80">
+            Inquiry
+        </button>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col md:flex-row w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-margin-desktop gap-gutter items-start justify-center">
+<!-- Editorial Context Column -->
+<div class="w-full md:w-5/12 flex flex-col gap-8 sticky top-32">
+<div class="flex flex-col gap-4">
+<span class="inline-flex items-center px-3 py-1 bg-sage text-espresso font-label-technical text-label-technical border border-espresso self-start">
+<span class="material-symbols-outlined mr-2 text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Secure Export Validated
+                </span>
+<h1 class="font-display-lg text-display-lg hidden md:block">Direct From<br/>The Source</h1>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile block md:hidden">Direct From The Source</h1>
+<p class="font-body-lg text-body-lg max-w-md text-taupe-muted">
+                    Initiate wholesale inquiries or request technical samples for global export. Our dedicated technical team reviews all international mandates within 24 hours.
+                </p>
+</div>
+<div class="border-t border-taupe-muted pt-8 flex flex-col gap-6 mt-8">
+<h3 class="font-label-ui text-label-ui text-espresso">CONTACT REGISTRY</h3>
+<div class="flex flex-col gap-1">
+<span class="font-label-technical text-label-technical text-taupe-muted">Direct Line (Global)</span>
+<a class="font-body-lg text-body-lg text-espresso hover:text-terracotta transition-colors" href="tel:+919876543210">+91 98765 43210</a>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-technical text-label-technical text-taupe-muted">Export Documentation</span>
+<a class="font-body-lg text-body-lg text-espresso hover:text-terracotta transition-colors" href="mailto:export@gujaratgold.com">export@gujaratgold.com</a>
+</div>
+</div>
+</div>
+<!-- Form Column -->
+<div class="w-full md:w-7/12 mt-12 md:mt-0">
+<div class="bg-sand border border-taupe-muted p-6 md:p-12 relative shadow-none">
+<!-- Decorative Corner Accents -->
+<div class="absolute top-0 left-0 w-4 h-4 border-t border-l border-espresso"></div>
+<div class="absolute top-0 right-0 w-4 h-4 border-t border-r border-espresso"></div>
+<div class="absolute bottom-0 left-0 w-4 h-4 border-b border-l border-espresso"></div>
+<div class="absolute bottom-0 right-0 w-4 h-4 border-b border-r border-espresso"></div>
+<form class="flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<label class="font-label-technical text-label-technical text-espresso" for="company">Company Name</label>
+<input class="bg-transparent border-0 border-b-2 border-espresso text-espresso font-body-md text-body-md px-0 py-2 focus:border-terracotta transition-colors rounded-none placeholder:text-taupe-muted/50" id="company" name="company" placeholder="Registered Trading Entity" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-technical text-label-technical text-espresso" for="destination">Country / Destination Port</label>
+<input class="bg-transparent border-0 border-b-2 border-espresso text-espresso font-body-md text-body-md px-0 py-2 focus:border-terracotta transition-colors rounded-none placeholder:text-taupe-muted/50" id="destination" name="destination" placeholder="e.g., Jebel Ali, UAE" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col gap-2">
+<label class="font-label-technical text-label-technical text-espresso" for="inquiry_type">Inquiry Type</label>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b-2 border-espresso text-espresso font-body-md text-body-md px-0 py-2 focus:border-terracotta transition-colors rounded-none appearance-none cursor-pointer" id="inquiry_type" name="inquiry_type">
+<option value="wholesale">Bulk Wholesale</option>
+<option value="sample">Sample Request</option>
+<option value="consultation">Technical Consultation</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-espresso">
+<span class="material-symbols-outlined text-xl">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-technical text-label-technical text-espresso" for="volume">Volume Required (MT)</label>
+<input class="bg-transparent border-0 border-b-2 border-espresso text-espresso font-body-md text-body-md px-0 py-2 focus:border-terracotta transition-colors rounded-none placeholder:text-taupe-muted/50" id="volume" min="1" name="volume" placeholder="Metric Tons" type="number"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-technical text-label-technical text-espresso flex justify-between items-end" for="message">
+                            Message / Technical Requirements
+                            <span class="text-xs text-taupe-muted opacity-70">Optional</span>
+</label>
+<textarea class="bg-transparent border-0 border-b-2 border-espresso text-espresso font-body-md text-body-md px-0 py-2 focus:border-terracotta transition-colors rounded-none placeholder:text-taupe-muted/50 resize-y" id="message" name="message" placeholder="Specify grade, sizing, or compliance certificates needed..." rows="4"></textarea>
+</div>
+<div class="mt-4">
+<button class="w-full bg-espresso text-white font-label-ui text-label-ui px-8 py-5 rounded-none hover:bg-terracotta transition-colors duration-0 uppercase tracking-widest cursor-pointer" type="submit">
+                            Submit Inquiry
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-espresso dark:bg-surface-container-lowest w-full mt-section-gap border-t-2 border-espresso grid grid-cols-1 md:grid-cols-2 gap-gutter px-margin-desktop py-margin-mobile">
+<div class="flex flex-col gap-4">
+<span class="font-headline-md text-headline-md text-warm-cream">Gujarat Gold</span>
+<p class="font-body-md text-body-md text-warm-cream dark:text-on-surface-variant opacity-80">
+                © 2024 Gujarat Gold Exports. Heritage technical records verified.
+            </p>
+</div>
+<div class="flex gap-8 md:justify-end items-end">
+<a class="text-warm-cream dark:text-on-surface-variant opacity-80 font-label-technical text-label-technical hover:opacity-100 hover:text-terracotta transition-all duration-150" href="#">Compliance</a>
+<a class="text-warm-cream dark:text-on-surface-variant opacity-80 font-label-technical text-label-technical hover:opacity-100 hover:text-terracotta transition-all duration-150" href="#">Export Protocols</a>
+<a class="text-warm-cream dark:text-on-surface-variant opacity-80 font-label-technical text-label-technical hover:opacity-100 hover:text-terracotta transition-all duration-150" href="#">Privacy</a>
+<a class="text-warm-cream dark:text-on-surface-variant opacity-80 font-label-technical text-label-technical hover:opacity-100 hover:text-terracotta transition-all duration-150" href="#">Contact</a>
+</div>
+</footer>
+</body></html>
